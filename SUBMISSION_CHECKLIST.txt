@@ -1,0 +1,8 @@
+Before submitting:
+[ ] Add all four actual names, enrollment numbers and contributions to report / PPT.
+[ ] Install requirements and run START_WINDOWS.bat; verify browser demo and capture real screenshots for README/report.
+[ ] Run tests and benchmark locally if needed; benchmark can take minutes.
+[ ] Handwrite the 2x2 and 3x3 models and phase explanations using VIVA_AND_NOTEBOOK.md.
+[ ] Create a real Git repository; every member contributes, reviews and commits their own work. Do not fake history.
+[ ] Declare AI assistance (already included in report/README); understand and adapt algorithms in accordance with handbook.
+[ ] Review draft and submit ZIP, report PDF and PPT as requested by sir.
